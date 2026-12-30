@@ -1,0 +1,12 @@
+{
+  "training_instance": "ml.m5.large",
+  "training_seconds": 137,
+  "billable_training_seconds": 137,
+  "model_size_kb": 56.5,
+  "endpoint_instance": "ml.m5.large",
+  "endpoint_startup_seconds": 202,
+  "requests_timed": 20,
+  "request_ms_median": 13.7,
+  "request_ms_fastest": 11.8,
+  "request_ms_slowest": 23.0
+}

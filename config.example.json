@@ -1,0 +1,9 @@
+{
+  "region": "us-east-1",
+  "bucket": "YOUR-LAB-BUCKET-NAME",
+  "prefix": "it7207-capstone",
+  "role_arn": "",
+  "xgboost_image_uri": "",
+  "training_instance": "ml.m5.large",
+  "endpoint_instance": "ml.m5.large"
+}

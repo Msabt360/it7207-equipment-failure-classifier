@@ -1,0 +1,17 @@
+{
+  "job_name": "it7207-train-1230-122954",
+  "status": "Completed",
+  "container": "sagemaker-xgboost:1.7-1",
+  "instance_type": "ml.m5.large",
+  "training_seconds": 137,
+  "billable_seconds": 137,
+  "hyperparameters": {
+    "objective": "binary:logistic",
+    "num_round": 100,
+    "max_depth": 5,
+    "eta": 0.2,
+    "subsample": 0.8,
+    "eval_metric": "logloss",
+    "seed": 42
+  }
+}

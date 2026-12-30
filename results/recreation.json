@@ -1,0 +1,9 @@
+{
+  "first_endpoint": "it7207-endpoint-1230-123316",
+  "recreated_endpoint": "it7207-endpoint-1230-123824",
+  "startup_seconds": 202,
+  "first_score": 0.000854,
+  "recreated_score": 0.000854,
+  "same_prediction": true,
+  "model_version": "v1-7452d38a"
+}

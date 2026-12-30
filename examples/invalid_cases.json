@@ -1,0 +1,22 @@
+[
+  {
+    "case": "missing field",
+    "expected": "torque_nm is missing",
+    "reading": {"type": "M", "air_temperature_k": 300.1, "process_temperature_k": 310.2, "rotational_speed_rpm": 1500, "tool_wear_min": 100}
+  },
+  {
+    "case": "unsupported Type",
+    "expected": "type must be one of H, L, M",
+    "reading": {"type": "X", "air_temperature_k": 300.1, "process_temperature_k": 310.2, "rotational_speed_rpm": 1500, "torque_nm": 40.0, "tool_wear_min": 100}
+  },
+  {
+    "case": "non-numeric value",
+    "expected": "rotational_speed_rpm must be a number",
+    "reading": {"type": "M", "air_temperature_k": 300.1, "process_temperature_k": 310.2, "rotational_speed_rpm": "fast", "torque_nm": 40.0, "tool_wear_min": 100}
+  },
+  {
+    "case": "non-finite value",
+    "expected": "torque_nm must be finite",
+    "reading": {"type": "M", "air_temperature_k": 300.1, "process_temperature_k": 310.2, "rotational_speed_rpm": 1500, "torque_nm": "Infinity", "tool_wear_min": 100}
+  }
+]

@@ -1,0 +1,4 @@
+# Keep the dataset byte-for-byte so its checksum still matches after cloning
+data/ai4i2020.csv -text
+*.tar.gz binary
+*.sh text eol=lf

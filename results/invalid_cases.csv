@@ -1,0 +1,5 @@
+case,expected,happened,passed,checked_in,requests_sent_to_aws
+missing field,rejected: torque_nm is missing,rejected: torque_nm is missing,True,client,0
+unsupported Type,"rejected: type must be one of H, L, M","rejected: type must be one of H, L, M, got 'X'",True,client,0
+non-numeric value,rejected: rotational_speed_rpm must be a number,"rejected: rotational_speed_rpm must be a number, got 'fast'",True,client,0
+non-finite value,rejected: torque_nm must be finite,"rejected: torque_nm must be finite, got 'Infinity'",True,client,0

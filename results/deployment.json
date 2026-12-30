@@ -1,0 +1,7 @@
+{
+  "endpoint_name": "it7207-endpoint-1230-123316",
+  "model_name": "it7207-model-1230-123315",
+  "model_version": "v1-7452d38a",
+  "instance_type": "ml.m5.large",
+  "startup_seconds": 202
+}

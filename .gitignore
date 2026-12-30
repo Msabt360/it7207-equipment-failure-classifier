@@ -1,0 +1,15 @@
+# Private settings and evidence (screenshots can show account details)
+config.json
+.env
+*.pem
+.aws/
+evidence/
+
+# Local files
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.zip
+prepared/
+RUN_ME_FIRST.md

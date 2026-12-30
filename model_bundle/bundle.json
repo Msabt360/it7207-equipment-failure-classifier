@@ -1,0 +1,93 @@
+{
+  "model_version": "v1-7452d38a",
+  "created_utc": "2026-12-30T12:33:15+00:00",
+  "threshold": 0.25,
+  "score_meaning": "XGBoost score from 0 to 1. Higher means more like the failures in the training data. It is not a calibrated probability.",
+  "preprocessing": {
+    "input_fields": [
+      "type",
+      "air_temperature_k",
+      "process_temperature_k",
+      "rotational_speed_rpm",
+      "torque_nm",
+      "tool_wear_min"
+    ],
+    "units": {
+      "type": "L, M or H",
+      "air_temperature_k": "kelvin",
+      "process_temperature_k": "kelvin",
+      "rotational_speed_rpm": "rpm",
+      "torque_nm": "Nm",
+      "tool_wear_min": "minutes"
+    },
+    "feature_order": [
+      "air_temperature_k",
+      "process_temperature_k",
+      "rotational_speed_rpm",
+      "torque_nm",
+      "tool_wear_min",
+      "type_H",
+      "type_L",
+      "type_M"
+    ],
+    "type_encoding": "one-hot",
+    "type_categories": [
+      "H",
+      "L",
+      "M"
+    ],
+    "numeric_scaling": "none",
+    "training_ranges": {
+      "air_temperature_k": [
+        295.3,
+        304.5
+      ],
+      "process_temperature_k": [
+        305.7,
+        313.8
+      ],
+      "rotational_speed_rpm": [
+        1168.0,
+        2886.0
+      ],
+      "torque_nm": [
+        3.8,
+        76.6
+      ],
+      "tool_wear_min": [
+        0.0,
+        253.0
+      ]
+    }
+  },
+  "training": {
+    "job_name": "it7207-train-1230-122954",
+    "status": "Completed",
+    "container": "sagemaker-xgboost:1.7-1",
+    "instance_type": "ml.m5.large",
+    "training_seconds": 137,
+    "billable_seconds": 137,
+    "hyperparameters": {
+      "objective": "binary:logistic",
+      "num_round": 100,
+      "max_depth": 5,
+      "eta": 0.2,
+      "subsample": 0.8,
+      "eval_metric": "logloss",
+      "seed": 42
+    }
+  },
+  "dataset_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "split_seed": 42,
+  "model_file": "model.tar.gz",
+  "model_sha256": "f4c553b2bd7e87697364a6407d0bb90e2b687a3832931f12dedae87564f002cc",
+  "model_size_bytes": 57884,
+  "python": "3.10.20",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.5.2",
+    "xgboost": "1.7.6",
+    "boto3": "1.45.10"
+  }
+}

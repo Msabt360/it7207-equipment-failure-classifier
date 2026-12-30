@@ -1,0 +1,12 @@
+# Used with Python 3.10 on SageMaker and 3.11 for the offline tests. xgboost matches the SageMaker XGBoost 1.7-1 container.
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+matplotlib==3.9.4
+xgboost==1.7.6
+scipy==1.13.1
+pytest==8.3.4
+boto3>=1.34
+ipykernel
+nbclient
+nbformat

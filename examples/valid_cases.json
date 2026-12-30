@@ -1,0 +1,98 @@
+[
+  {
+    "record_id": 1492,
+    "actual_class": 1,
+    "reading": {
+      "type": "M",
+      "air_temperature_k": 298.0,
+      "process_temperature_k": 308.7,
+      "rotational_speed_rpm": 1479.0,
+      "torque_nm": 58.5,
+      "tool_wear_min": 176.0
+    }
+  },
+  {
+    "record_id": 8690,
+    "actual_class": 1,
+    "reading": {
+      "type": "L",
+      "air_temperature_k": 297.1,
+      "process_temperature_k": 308.5,
+      "rotational_speed_rpm": 1323.0,
+      "torque_nm": 44.4,
+      "tool_wear_min": 207.0
+    }
+  },
+  {
+    "record_id": 4078,
+    "actual_class": 1,
+    "reading": {
+      "type": "H",
+      "air_temperature_k": 302.1,
+      "process_temperature_k": 310.7,
+      "rotational_speed_rpm": 1294.0,
+      "torque_nm": 62.4,
+      "tool_wear_min": 101.0
+    }
+  },
+  {
+    "record_id": 7083,
+    "actual_class": 1,
+    "reading": {
+      "type": "L",
+      "air_temperature_k": 300.7,
+      "process_temperature_k": 310.4,
+      "rotational_speed_rpm": 1416.0,
+      "torque_nm": 61.8,
+      "tool_wear_min": 209.0
+    }
+  },
+  {
+    "record_id": 1337,
+    "actual_class": 0,
+    "reading": {
+      "type": "H",
+      "air_temperature_k": 298.7,
+      "process_temperature_k": 310.2,
+      "rotational_speed_rpm": 1613.0,
+      "torque_nm": 36.0,
+      "tool_wear_min": 0.0
+    }
+  },
+  {
+    "record_id": 7655,
+    "actual_class": 0,
+    "reading": {
+      "type": "L",
+      "air_temperature_k": 300.4,
+      "process_temperature_k": 311.5,
+      "rotational_speed_rpm": 1596.0,
+      "torque_nm": 32.5,
+      "tool_wear_min": 154.0
+    }
+  },
+  {
+    "record_id": 7858,
+    "actual_class": 0,
+    "reading": {
+      "type": "L",
+      "air_temperature_k": 300.5,
+      "process_temperature_k": 311.9,
+      "rotational_speed_rpm": 1350.0,
+      "torque_nm": 51.7,
+      "tool_wear_min": 18.0
+    }
+  },
+  {
+    "record_id": 9912,
+    "actual_class": 0,
+    "reading": {
+      "type": "L",
+      "air_temperature_k": 298.6,
+      "process_temperature_k": 308.9,
+      "rotational_speed_rpm": 1327.0,
+      "torque_nm": 58.8,
+      "tool_wear_min": 9.0
+    }
+  }
+]

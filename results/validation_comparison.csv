@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1,true_negatives,false_positives,false_negatives,true_positives
+majority-class baseline,0.966,0.0,0.0,0.0,1449.0,0.0,51.0,0.0
+"original model, threshold 0.5",0.9853,0.8372,0.7059,0.766,1442.0,7.0,15.0,36.0
+"changed threshold, 0.25",0.9853,0.7843,0.7843,0.7843,1438.0,11.0,11.0,40.0

@@ -1,0 +1,9 @@
+record_id,expected,predicted,match,score,model_version
+1492,1,0,False,0.000854,v1-7452d38a
+8690,1,0,False,0.016628,v1-7452d38a
+4078,1,1,True,0.545404,v1-7452d38a
+7083,1,1,True,0.993834,v1-7452d38a
+1337,0,0,True,9.7e-05,v1-7452d38a
+7655,0,0,True,0.000398,v1-7452d38a
+7858,0,0,True,0.001203,v1-7452d38a
+9912,0,0,True,0.0022,v1-7452d38a
